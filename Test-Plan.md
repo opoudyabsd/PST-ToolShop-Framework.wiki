@@ -75,7 +75,7 @@ Since this is an educational project, the bug report will be used as a demonstra
 ## 3.5. Entry & Exit criteria
 Entry (before testing begins):
 - Application under test (AUT) is accessible and stable
-- Test cases are defined in Notion
+- Test cases and user stories are defined in GitHub Wiki
 - The TAF setup was installed
 Exit (testing is considered done):
 - All planned test steps are implemented as automation scripts
@@ -85,9 +85,9 @@ Exit (testing is considered done):
 ## 4.1. Resources
 | **Name of process** | **Tool** | **Link** |
 | --- | --- | --- |
-| Bug tracking | Notion | WillBeProvided |
-| Test Cases | Notion | Link - [Test Cases](https://app.notion.com/p/Test-Cases-3628e3a49732802ab0fff8304be0265e?pvs=21)  |
-| User Stories | Notion | Link - [User Story](https://app.notion.com/p/User-Story-35f8e3a4973280cb8a38c9ee39a21c4f?pvs=21) |
+| Bug tracking | GitHub Issues / Projects | [GitHub Issues](https://github.com/opoudyabsd/PST-ToolShop-Framework/issues) |
+| Test Cases | GitHub Wiki | [[User-Stories]] |
+| User Stories | GitHub Wiki | [[User-Stories]] |
 | API Documentation | Swagger | Link - [Practice Software Testing Swagger UI](https://api.practicesoftwaretesting.com/api/documentation) |
 | Project Architecture | Official Documentation | Link - [Architecture](https://testsmith-io.github.io/practice-software-testing/#/architecture) |
 | AUT URL | Link to the AUT | [Practice Software Testing - Toolshop - v5.0](https://practicesoftwaretesting.com/) |
