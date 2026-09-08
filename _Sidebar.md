@@ -2,6 +2,8 @@
 - [[Home]]
 - [[Test-Plan]]
 - [[User-Stories]]
+- [[Framework architecture]]
+- [[Test Cases]]
 - [Kanban Board ↗](https://github.com/opoudyabsd/PST-ToolShop-Framework/projects)
 
 ## Project links
