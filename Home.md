@@ -1,10 +1,7 @@
 # PST-ToolShop-Framework Wiki
 
-Welcome to the **Practice Software Testing (PST) ToolShop** automation testing documentation.
 
----
-
-### 🚀 Quick Navigation
+### Quick Navigation
 
 | Section | Description | Link |
 | :--- | :--- | :--- |
