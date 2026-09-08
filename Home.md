@@ -12,6 +12,5 @@
 ---
 
 ###  Codebase
-- **GitHub Repository:** [opoudyabsd/PST-ToolShop-Framework](https://github.com/opoudyabsd/PST-ToolShop-Framework)
-- **Kanban Board:** 
-- **Application Under Test (AUT):** [Practice Software Testing Toolshop v5.0](https://practicesoftwaretesting.com/)
+- **GitHub Repository:** [opoudyabsd/PST-ToolShop-Framework](https://github.com/opoudyabsd/PST-ToolShop-Framework) 
+- **System Under Test (SUT):** [Practice Software Testing Toolshop v5.0](https://practicesoftwaretesting.com/)
