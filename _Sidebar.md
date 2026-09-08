@@ -1,10 +1,10 @@
-### 📋 Planning
+###  Planning
 - [[Home]]
 - [[Test-Plan]]
 - [[User-Stories]]
 - [Kanban Board ↗](https://github.com/opoudyabsd/PST-ToolShop-Framework/projects)
 
-### 📖 User Stories
+### User Stories
 - [[Product-Overview]]
 - [[Product-Detail]]
 - [[Browse-Products-by-Category]]
@@ -27,7 +27,7 @@
 - [[Multi-Language-Support]]
 - [[Privacy-Policy]]
 
-### 🔗 Project Links
-- [Main Code Repository ↗](https://github.com/opoudyabsd/PST-ToolShop-Framework)
+### Project Links
+- [Code Repository ↗](https://github.com/opoudyabsd/PST-ToolShop-Framework)
 - [Practice Software Testing ↗](https://practicesoftwaretesting.com/)
 - [Swagger API Docs ↗](https://api.practicesoftwaretesting.com/api/documentation)
