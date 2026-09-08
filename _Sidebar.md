@@ -1,7 +1,6 @@
-###  Planning
-- [[Home]]
-- [[Test-Plan]]
-- [[User-Stories]]
+- [Home]
+- [Test-Plan]
+- [User-Stories]
 - [Kanban Board ↗](https://github.com/opoudyabsd/PST-ToolShop-Framework/projects)
 
 ### Project Links
